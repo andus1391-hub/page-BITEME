@@ -254,7 +254,7 @@ img {
   position: absolute;
   inset: -2.3cqw 0 0 -1.8cqw;
   z-index: -1;
-  background: url("images/main_bg.png") left top / cover;
+  background: url("../images/main_bg.png") left top / cover;
 }
 
 .hero h1 {
@@ -349,7 +349,7 @@ img {
 
 .checklist {
   aspect-ratio: 4 / 3;
-  background: #e0d7cb url("/images/section1_bg.png") center / cover;
+  background: #e0d7cb url("../images/section1_bg.png") center / cover;
 }
 
 .check-intro {
@@ -429,7 +429,7 @@ img {
   margin-top: 1.2cqw;
   padding: 6.1cqw 2.4cqw 6.7cqw 4.8cqw;
   aspect-ratio: 10 / 7;
-  background: url("/images/section1_check_bg.png") center / 100% 100% no-repeat;
+  background: url("../images/section1_check_bg.png") center / 100% 100% no-repeat;
 }
 
 .check-note li,
@@ -457,7 +457,7 @@ img {
 }
 
 .check-note li::before {
-  --marker: url("/images/section1_icon5.svg");
+  --marker: url("../images/section1_icon5.svg");
 }
 
 .check-spray {
@@ -561,7 +561,7 @@ img {
 }
 
 .secret-tags li::before {
-  --marker: url("/images/section2_icon4.svg");
+  --marker: url("../images/section2_icon4.svg");
   flex-basis: 2.2cqw;
 }
 
@@ -581,7 +581,7 @@ img {
 }
 .spray {
   aspect-ratio: 4 / 3;
-  background: #faf2df url("/images/section3_bg.png") center / cover;
+  background: #faf2df url("../images/section3_bg.png") center / cover;
 }
 
 .spray h2 {
@@ -626,7 +626,7 @@ img {
   width: 40.6%;
   min-height: 23.4cqw;
   padding: 3.25cqw 1cqw 3.4cqw 6.6cqw;
-  background: url("/images/section3_memo.png") center / 100% 100% no-repeat;
+  background: url("../images/section3_memo.png") center / 100% 100% no-repeat;
 }
 
 .spray-note h3 {
@@ -653,7 +653,7 @@ img {
 }
 
 .spray-note li::before {
-  --marker: url("/images/section3_icon3.svg");
+  --marker: url("../images/section3_icon3.svg");
 }
 
 .spray-paw {
@@ -740,7 +740,7 @@ img {
   content: "";
   flex: 0 0 5.1cqw;
   aspect-ratio: 74 / 48;
-  background: url("/images/section4_icon7.png") center / contain no-repeat;
+  background: url("../images/section4_icon7.png") center / contain no-repeat;
 }
 
 .feature p {
@@ -817,7 +817,7 @@ img {
 
 .diary {
   aspect-ratio: 1200 / 1007;
-  background: #f8eee5 url("/images/section5_bg.png") center / cover;
+  background: #f8eee5 url("../images/section5_bg.png") center / cover;
 }
 
 .diary h2 {
