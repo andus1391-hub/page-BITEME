@@ -241,6 +241,8 @@ img {
 .sticker {
   paint-order: stroke fill;
   -webkit-text-stroke: .95cqw #fff;
+
+
 }
 
 .hero {
@@ -1044,6 +1046,16 @@ img {
   font-size: 3.76cqw;
   letter-spacing: -.05em;
   color: var(--rose);
+    /* 추가 */
+  animation: closing-float 3s ease-in-out infinite;
+}
+@keyframes closing-float {
+  0%, 100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-1.5cqw);
+  }
 }
 
 .closing-happy {
