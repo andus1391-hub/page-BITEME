@@ -1565,9 +1565,9 @@ img {
   .secret-cat {
     --w: 12%;
     left: auto;
-    right: 3%;
+    right: 10%;
     top: auto;
-    bottom: 16%;
+    bottom: 13%;
   }
 
   .secret-mascot {
@@ -1682,7 +1682,7 @@ img {
 
   .feature-cat-one {
     --w: 16%;
-    bottom: 89%;
+    bottom: 94%;
     left: 6%;
   }
 
@@ -1769,7 +1769,7 @@ img {
   .diary-cat {
     --w: 11%;
     right: 2%;
-    top: 49%;
+    top: 54%;
   }
 
   .faq {
